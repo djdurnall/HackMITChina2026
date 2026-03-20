@@ -7,7 +7,7 @@ AI-powered feedback in a clean and responsive interface.
 
 ------------------------------------------------------------------------
 
-## 📚 Project Background
+## Project Background
 
 The **LEH Revision Portal** was created to provide students with a fast,
 accessible revision tool that works without installation or complex
@@ -26,7 +26,7 @@ website, or learning platform.
 
 ------------------------------------------------------------------------
 
-## ✨ Features
+## Features
 
 ### Core Features
 
@@ -65,7 +65,7 @@ website, or learning platform.
 
 ------------------------------------------------------------------------
 
-## 🧱 Project Structure
+## Project Structure
 
 This project is intentionally built as a **single-file application** to
 keep it easy to use and edit.
@@ -104,7 +104,7 @@ keep it easy to use and edit.
 
 ------------------------------------------------------------------------
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 No installation is required.
 
@@ -193,7 +193,7 @@ APP_VERSION: "1.0.0"
 
 ------------------------------------------------------------------------
 
-## 🔑 Dependencies
+## Dependencies
 
 This project uses CDN-based dependencies (no installation needed).
 
@@ -211,7 +211,7 @@ This project uses CDN-based dependencies (no installation needed).
 
 ------------------------------------------------------------------------
 
-## 🔐 Setting Up the AI Marking System
+## Setting Up the AI Marking System
 
 To enable AI marking:
 
@@ -240,7 +240,7 @@ The portal was built with the following priorities:
 
 ------------------------------------------------------------------------
 
-## 🧩 Future Improvements
+## Future Improvements
 
 Possible future features:
 
@@ -254,7 +254,7 @@ Possible future features:
 
 ------------------------------------------------------------------------
 
-## 📄 License
+## License
 
 This project is free to use for educational purposes.\
 You may modify and adapt it for use in schools or personal revision
@@ -262,7 +262,7 @@ platforms.
 
 ------------------------------------------------------------------------
 
-## 👨‍🏫 Author Purpose
+## Author Purpose
 
 This portal was designed to support students preparing for exams by
 combining:
